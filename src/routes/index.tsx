@@ -22,7 +22,7 @@ function Index() {
     <main className="space-y-14">
       <section className="space-y-4">
         <p className="reveal" style={d(100)}>
-          I'm Michaela Nunn, an engineer and builder based in Washington, DC <span className="text-primary">✿</span>
+          I'm Michaela Nunn, an engineer based in Washington, DC <span className="text-primary">✿</span>
         </p>
         <p className="reveal text-muted-foreground" style={d(200)}>
           I've worked in electrical design at Stantec Inc. and as a full-stack programmer at ScaleHouse Systems Inc.
