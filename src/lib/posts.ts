@@ -12,4 +12,14 @@ export const posts: Post[] = [
       "Thought (can be involunatry, uncontrollable) -> Emotion (we have full control over this)"
     ],
   },
+
+{
+    slug: "test-post",
+    title: "Test Post",
+    date: "Dec 2026",
+    body: [
+      "one.",
+      "two.",
+    ],
+  },
 ];
